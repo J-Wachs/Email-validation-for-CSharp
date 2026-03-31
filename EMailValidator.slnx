@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution items/">
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="EMailValidator/EMailValidator.csproj" />
+</Solution>
